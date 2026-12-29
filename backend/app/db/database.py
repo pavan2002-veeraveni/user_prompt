@@ -47,6 +47,7 @@ def init_db() -> None:
         """)
 
 def save_run(run_data: dict[str, Any]) -> None:
+    init_db()
     with _connect() as conn:
         conn.execute(
             """INSERT INTO runs (run_id, task_name, adapter_mode, status, created_at, duration_ms, result_json, metrics_json, quarantine_json, error_message)
@@ -72,6 +73,7 @@ def save_run(run_data: dict[str, Any]) -> None:
             )
 
 def list_runs(limit: int = 50) -> list[dict[str, Any]]:
+    init_db()
     with _connect() as conn:
         rows = conn.execute(
             "SELECT run_id, task_name, adapter_mode, status, created_at, duration_ms FROM runs ORDER BY created_at DESC LIMIT ?",

@@ -1,0 +1,34 @@
+{
+  "run_id": "feb75e9a-8bd8-40a9-9617-56eb7591fbfa",
+  "task_name": "templating",
+  "adapter_mode": "local_mock",
+  "events": [
+    {
+      "run_id": "feb75e9a-8bd8-40a9-9617-56eb7591fbfa",
+      "timestamp": "2026-12-29T07:24:41.923653+00:00",
+      "stage": "template_render",
+      "status": "ok",
+      "duration_ms": 0.12,
+      "metadata": {}
+    },
+    {
+      "run_id": "feb75e9a-8bd8-40a9-9617-56eb7591fbfa",
+      "timestamp": "2026-12-29T07:24:41.923724+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 17,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "feb75e9a-8bd8-40a9-9617-56eb7591fbfa",
+      "timestamp": "2026-12-29T07:24:41.923745+00:00",
+      "stage": "task_complete",
+      "status": "success",
+      "duration_ms": 0.23,
+      "metadata": {}
+    }
+  ]
+}

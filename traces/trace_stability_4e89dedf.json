@@ -1,0 +1,305 @@
+{
+  "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+  "task_name": "stability",
+  "adapter_mode": "local_mock",
+  "events": [
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.207013+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 28,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.208581+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.46,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.208711+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.05,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.208945+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 29,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.210357+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.34,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.210619+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.04,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.210843+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 28,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.212263+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.36,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.212402+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.03,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.212612+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 27,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.213926+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.26,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.214049+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.03,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.214246+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 29,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.215458+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.14,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.215581+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.04,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.215794+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 28,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.217151+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.3,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.217271+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.04,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.217482+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 27,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.218605+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.07,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.218735+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.04,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.218956+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 29,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.220654+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.63,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.220767+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.03,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.221028+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 29,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.222326+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.23,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.222440+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.03,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.222670+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 29,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.224089+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.36,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.224206+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.04,
+      "metadata": {}
+    },
+    {
+      "run_id": "4e89dedf-3736-48f4-b3e9-48040c4e744a",
+      "timestamp": "2026-12-29T07:25:23.225825+00:00",
+      "stage": "task_complete",
+      "status": "success",
+      "duration_ms": 18.96,
+      "metadata": {}
+    }
+  ]
+}

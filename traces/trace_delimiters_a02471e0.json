@@ -1,0 +1,44 @@
+{
+  "run_id": "a02471e0-1cd9-4a27-bf7d-22d65123c629",
+  "task_name": "delimiters",
+  "adapter_mode": "local_mock",
+  "events": [
+    {
+      "run_id": "a02471e0-1cd9-4a27-bf7d-22d65123c629",
+      "timestamp": "2026-12-29T07:25:07.501756+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": 32,
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "a02471e0-1cd9-4a27-bf7d-22d65123c629",
+      "timestamp": "2026-12-29T07:25:07.503249+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 1.43,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "a02471e0-1cd9-4a27-bf7d-22d65123c629",
+      "timestamp": "2026-12-29T07:25:07.503540+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.23,
+      "metadata": {}
+    },
+    {
+      "run_id": "a02471e0-1cd9-4a27-bf7d-22d65123c629",
+      "timestamp": "2026-12-29T07:25:07.504103+00:00",
+      "stage": "task_complete",
+      "status": "success",
+      "duration_ms": 2.48,
+      "metadata": {}
+    }
+  ]
+}
