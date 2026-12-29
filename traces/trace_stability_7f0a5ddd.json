@@ -1,0 +1,305 @@
+{
+  "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+  "task_name": "stability",
+  "adapter_mode": "local_mock",
+  "events": [
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153180+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153210+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.01,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153231+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.01,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153300+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153321+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.01,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153334+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.01,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153386+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153401+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.01,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153411+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.0,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153455+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153469+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153500+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.01,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153558+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153574+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.01,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153585+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.0,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153633+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153659+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.01,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153673+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.0,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153733+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153753+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.01,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153765+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.0,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153813+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153828+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.01,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153839+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.0,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153884+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153913+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.01,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153928+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.01,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153981+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.153998+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.01,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.154010+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.01,
+      "metadata": {}
+    },
+    {
+      "run_id": "7f0a5ddd-33da-49a7-a581-581df1c27bcd",
+      "timestamp": "2026-12-29T06:15:44.155131+00:00",
+      "stage": "task_complete",
+      "status": "success",
+      "duration_ms": 2.01,
+      "metadata": {}
+    }
+  ]
+}

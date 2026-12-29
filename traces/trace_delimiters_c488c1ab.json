@@ -1,0 +1,44 @@
+{
+  "run_id": "c488c1ab-3688-4613-8cec-a7177ac11936",
+  "task_name": "delimiters",
+  "adapter_mode": "local_mock",
+  "events": [
+    {
+      "run_id": "c488c1ab-3688-4613-8cec-a7177ac11936",
+      "timestamp": "2026-12-29T06:15:44.152284+00:00",
+      "stage": "token_budget",
+      "status": "ok",
+      "duration_ms": 0.0,
+      "metadata": {
+        "estimated_tokens": "[REDACTED_SECRET]",
+        "budget": 1200
+      }
+    },
+    {
+      "run_id": "c488c1ab-3688-4613-8cec-a7177ac11936",
+      "timestamp": "2026-12-29T06:15:44.152331+00:00",
+      "stage": "provider_call",
+      "status": "ok",
+      "duration_ms": 0.02,
+      "metadata": {
+        "attempt": 1
+      }
+    },
+    {
+      "run_id": "c488c1ab-3688-4613-8cec-a7177ac11936",
+      "timestamp": "2026-12-29T06:15:44.152458+00:00",
+      "stage": "output_validation",
+      "status": "valid",
+      "duration_ms": 0.11,
+      "metadata": {}
+    },
+    {
+      "run_id": "c488c1ab-3688-4613-8cec-a7177ac11936",
+      "timestamp": "2026-12-29T06:15:44.152559+00:00",
+      "stage": "task_complete",
+      "status": "success",
+      "duration_ms": 0.34,
+      "metadata": {}
+    }
+  ]
+}

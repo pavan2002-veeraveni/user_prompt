@@ -1,0 +1,95 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: topic6-user-prompts-backend:local
+    container_name: topic6-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      PROVIDER_MODE: ${PROVIDER_MODE:-local_mock}
+      LLM_API_BASE_URL: ${LLM_API_BASE_URL:-https://api.openai.com/v1}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      DB_PATH: /app/data/assessment.db
+      TRACES_DIR: /app/traces
+      MAX_INPUT_CHARS: ${MAX_INPUT_CHARS:-4000}
+      MAX_TOKEN_BUDGET: ${MAX_TOKEN_BUDGET:-1200}
+      MAX_STEPS: ${MAX_STEPS:-12}
+      CALL_TIMEOUT_S: ${CALL_TIMEOUT_S:-5.0}
+      MAX_RETRIES: ${MAX_RETRIES:-3}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+    volumes:
+      - backend_data:/app/data
+      - ./traces:/app/traces
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    networks:
+      - app_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-/api/v1}
+    image: topic6-user-prompts-frontend:local
+    container_name: topic6-frontend
+    restart: unless-stopped
+    ports:
+      # Exposed on host port 5173 to match backend CORS allow_origins=["http://localhost:5173"]
+      - "5173:8080"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    networks:
+      - app_net
+
+  # Optional one-shot CLI runner reusing the exact backend image:
+  #   docker compose --profile cli run --rm cli templating
+  cli:
+    profiles: ["cli"]
+    image: topic6-user-prompts-backend:local
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    entrypoint: ["python", "cli.py"]
+    environment:
+      PROVIDER_MODE: ${PROVIDER_MODE:-local_mock}
+      LLM_API_BASE_URL: ${LLM_API_BASE_URL:-https://api.openai.com/v1}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      DB_PATH: /app/data/assessment.db
+      TRACES_DIR: /app/traces
+      MAX_INPUT_CHARS: ${MAX_INPUT_CHARS:-4000}
+      MAX_TOKEN_BUDGET: ${MAX_TOKEN_BUDGET:-1200}
+      MAX_STEPS: ${MAX_STEPS:-12}
+      CALL_TIMEOUT_S: ${CALL_TIMEOUT_S:-5.0}
+      MAX_RETRIES: ${MAX_RETRIES:-3}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+    volumes:
+      - backend_data:/app/data
+      - ./traces:/app/traces
+    networks:
+      - app_net
+
+volumes:
+  backend_data:
+    name: topic6_backend_data
+
+networks:
+  app_net:
+    name: topic6_app_net
+    driver: bridge
